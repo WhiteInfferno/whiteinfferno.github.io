@@ -45,7 +45,7 @@ My current work includes sharp constants for fractional Hardy-Littlewood maximal
 
 ## Conference Participation
 
-- **August 2026** · China–Japan–Korea (CJK) Workshop for Young Researchers in Functional Analysis, Seoul National University, Seoul, South Korea. **Oral presentation** — “Fractional Triangular Maximal Operators on Locally Finite Trees.”
+- **August 2026** · China–Japan–Korea (CJK) Workshop for Young Researchers in Functional Analysis, Seoul National University, Seoul, South Korea. **Oral presentation** — “Fractional Triangular Maximal Operators on Locally Finite Trees.” <a href="./cjk2026talk.jpg" style="display:inline-block;padding:2px 8px;border:1px solid currentColor;border-radius:5px;font-size:0.9em;text-decoration:none;">View talk photo</a>
 - **April 2025** · Conference on Harmonic Analysis and Its Applications, Shanghai University, Shanghai, China. **Organizing committee member.**
 - **November 2024** · 6th BYMAT (Bring Young Mathematicians Together) Conference, University of Valladolid, Valladolid, Spain. Attended.
 - **November 2023** · Harmonic Analysis Workshop, Shanghai University, Shanghai, China. **Organizing committee member and oral presenter.** Talk — “Sharp Constants for Fractional Hardy–Littlewood Maximal Operators on Finite Graphs.”
