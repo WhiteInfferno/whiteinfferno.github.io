@@ -7,7 +7,7 @@ I defended my Ph.D. dissertation in Applied Mathematics at Shanghai University i
 - Email1: [chenghaoxiang@shu.edu.cn](mailto:chenghaoxiang@shu.edu.cn)
 - Email2: [chenghaoxiangwz@163.com](mailto:chenghaoxiangwz@163.com)
 - ORCID: [0009-0001-4001-455X](https://orcid.org/0009-0001-4001-455X)
-- - [Curriculum Vitae (PDF)](./ncv.pdf)
+- [Curriculum Vitae](./ncv.pdf)
 
 ## Research Interests
 
